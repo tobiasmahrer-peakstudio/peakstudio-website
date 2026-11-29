@@ -461,6 +461,8 @@ a.ptile--plain:hover .mockup{ transform:scale(1.03); }
 .clients img{ height:36px; width:auto; max-width:150px; object-fit:contain; filter:brightness(0); }
 .clients img.tall{ height:48px; }
 .clients img.wide{ height:38px; max-width:200px; }  /* heybelle: long, thin wordmark */
+.clients img.xtall{ height:64px; }  /* Hotel Kirchbühl: sign + small wordmark (2026-11-29) */
+.clients__track a{ display:flex; align-items:center; }
 @keyframes marquee{ to{ transform:translateX(-50%); } }
 
 /* ---------- Label / text rows (Latviaplan) ---------- */
@@ -879,7 +881,7 @@ a.ptile--plain:hover .mockup{ transform:scale(1.03); }
   .foot-grid{ grid-template-columns:1fr; gap:24px; }
   .foot-bottom{ grid-template-columns:1fr; }
   .foot-bottom span + span{ grid-column:auto; }
-  .clients img{ height:28px; } .clients img.tall{ height:38px; } .clients img.wide{ height:30px; }
+  .clients img{ height:28px; } .clients img.tall{ height:38px; } .clients img.wide{ height:30px; } .clients img.xtall{ height:50px; }
 }
 
 
@@ -1073,3 +1075,7 @@ a.ptile--plain:hover .mockup{ transform:scale(1.03); }
   .reel--photo:has(.reel__photo[src*="hero-titelbild"]) .reel__links{ justify-content:flex-end; }
   .reel--photo:has(.reel__photo[src*="hero-titelbild"]) .reel__photo-shade{ background:linear-gradient(-20deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.15) 40%, rgba(0,0,0,0) 65%); }
 }
+
+/* hotels service (2026-11-29): price cards below the shoot list + small print */
+.pk-grid--after{ margin-top:clamp(56px, 7vw, 96px); }
+.pk-note{ margin:28px 0 0; max-width:820px; font-size:14px; line-height:1.7; color:var(--ink); }

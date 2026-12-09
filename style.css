@@ -438,6 +438,8 @@ html::before{
 
 /* Abschnitte liegen über dem Glühen des vorherigen Abschnitts */
 main > section{ position:relative; }
+/* keine harte Kante zwischen Abschnitten: das Glühen darf in den nächsten auslaufen (seitlich schneidet der Body ab) */
+.hero, .offers, .contact{ overflow:visible; }
 
 /* Atelier */
 .section--about{ display:grid; grid-template-columns:minmax(0, 6fr) minmax(0, 4fr); gap:var(--pad); align-items:center; }

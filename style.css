@@ -507,3 +507,13 @@ dialog.lightbox img{ max-width:92vw; max-height:86dvh; width:auto; height:auto; 
 .lightbox__nav{ top:50%; translate:0 -50%; }
 .lightbox__prev{ left:16px; }
 .lightbox__next{ right:16px; }
+
+/* Übergang zwischen den Seiten: Verlauf läuft weiter, Inhalt blendet sanft über */
+body::before{ animation-delay:calc(var(--bg-t, 0) * -1s); }
+html::before{ animation-delay:calc(var(--bg-t, 0) * -1s); }
+@view-transition{ navigation:auto; }
+.nav{ view-transition-name:nav; }
+.dock{ view-transition-name:dock; }
+::view-transition-group(root){ animation-duration:.45s; }
+::view-transition-old(root), ::view-transition-new(root){ animation-duration:.45s; animation-timing-function:ease; }
+@media (prefers-reduced-motion:reduce){ @view-transition{ navigation:none; } }
